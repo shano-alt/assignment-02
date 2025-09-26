@@ -2,4 +2,4 @@ Python version: 3.11.6
 Virtual environment: venv (activated)
 Django version: <run python -m django --version and fill>
 Runserver: working at http://127.0.0.1:8000/
-Git remote: not set / set to <https://github.com/shano-alt/assignment-2.git>
+Git remote: not set / set to <https://github.com/shano-alt/assignment-02.git>
