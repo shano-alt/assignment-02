@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}My Site{% endblock %}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    /* small style for clarity */
+    body { font-family: Arial, Helvetica, sans-serif; margin: 20px; }
+    nav a { margin-right: 12px; }
+    header, footer { margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  
+</body>
+</html>
